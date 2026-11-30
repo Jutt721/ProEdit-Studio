@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">ProEdit Studio</string>
+    <string name="studio_tagline">Video &amp; AI Photo Suite</string>
+    <string name="home_headline">Create without limits.</string>
+    <string name="home_subheadline">Cinema-grade video trimming, grading &amp; Gemini AI photo tools in one darkroom.</string>
+
+    <string name="section_video_editor">Video Editor</string>
+    <string name="section_video_subtitle">Trim, split, merge, slow-mo, LUTs, historical &amp; anime grades, text &amp; 1080p MP4.</string>
+    <string name="action_open_video_studio">Open Video Studio</string>
+    <string name="action_pick_video">Import Video</string>
+
+    <string name="section_photo_editor">AI Photo Editor</string>
+    <string name="section_photo_subtitle">Beauty retouch, anime/cartoon, historical frames, free LUTs &amp; Gemini AI Magic.</string>
+    <string name="action_open_photo_studio">Open Photo Studio</string>
+    <string name="action_pick_photo">Import Photo</string>
+
+    <string name="notice_offline_vs_ai" formatted="false">Local video, beauty, LUTs, anime &amp; Shorts tools run 100% free on-device. Cloud AI Magic tools require internet (pixel edits require Blaze).</string>
+    <string name="badge_offline_ready">Free • On-Device</string>
+    <string name="badge_cloud_ai">Free + Cloud AI</string>
+
+    <string name="nav_home">Studio</string>
+    <string name="nav_shorts">Shorts</string>
+    <string name="nav_video">Video</string>
+    <string name="nav_photo">AI Photo</string>
+    <string name="nav_free_ai">Free AI</string>
+
+    <string name="video_empty_title">No Video Loaded</string>
+    <string name="video_empty_subtitle">Pick any clip from your device using the Android Photo Picker to start editing.</string>
+    <string name="video_export_action">Export &amp; Save MP4</string>
+    <string name="video_export_cancel">Cancel Export</string>
+
+    <string name="photo_empty_title">No Photo Loaded</string>
+    <string name="photo_empty_subtitle">Import an image using the Android Photo Picker to grade colors, crop, blur, or transform with AI.</string>
+    <string name="photo_save_action">Save Image</string>
+    <string name="photo_ai_processing">Processing with Gemini AI (may take 30–60s)…</string>
+</resources>

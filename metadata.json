@@ -1,0 +1,6 @@
+{
+  "name": "ProEdit Studio",
+  "description": "A professional native Android video editor and AI photo editor built with Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
